@@ -1,10 +1,3 @@
-"""Відтворення ПР1 з інтелектуального аналізу даних.
-
-Запуск: python translation_research.py [--output КАТАЛОГ]
-Залежності: numpy (2+), pandas, scipy, statsmodels, matplotlib (3.9+).
-Дані синтетичні. Контрольні пари текстів і демонстраційні оцінки вбудовано.
-"""
-
 import argparse
 from collections import Counter
 from itertools import combinations, product
